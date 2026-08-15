@@ -1,13 +1,8 @@
 # Stripes Lawn Care
 
-Static website built with HTML/CSS.
+Clean static HTML/CSS website for Stripes Lawn Care.
 
-- index.html
-- style.css
-- assets/
-  - stripes-logo.jpeg
-  - stripes-mark.jpeg
-  - mowing-hero.jpeg
-  - lawn-photo.jpeg
+The hero is intentionally photo-free for a cleaner, more professional first impression.
+The newest Stripes logo is used in the header, hero graphic, and footer.
 
-Cloudflare: use no build command for this static site.
+Cloudflare: no build command is required.
