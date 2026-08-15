@@ -8,6 +8,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>OLATHE, KANSAS • LOCAL LAWN CARE</span>
+      <span>CALL <a href="tel:9133331180">913-333-1180</a></span>
+    </div>
+  </div>
+
   <header class="header">
     <div class="container nav">
       <a class="logo-link" href="#home" aria-label="Stripes Lawn Care home">
@@ -15,132 +22,195 @@
       </a>
       <nav class="nav-links">
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
         <a href="#area">Service Area</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="nav-cta" href="tel:9133331180">Get a Quote</a>
+      <a class="nav-cta" href="tel:9133331180">Get a Quote <span>→</span></a>
       <button class="menu-button" aria-label="Open menu">☰</button>
     </div>
   </header>
 
   <main>
-    <section class="hero clean-hero" id="home">
-      <div class="hero-mark" aria-hidden="true">
-        <img src="assets/stripes-logo.jpeg" alt="">
-      </div>
-      <div class="container clean-hero-content">
+    <section class="hero" id="home">
+      <div class="hero-shape shape-a"></div>
+      <div class="hero-shape shape-b"></div>
+      <div class="hero-dots"></div>
+
+      <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow green">STRIPES LAWN CARE</p>
+          <div class="mini-brand">
+            <img src="assets/stripes-mark.jpeg" alt="">
+            <span>STRIPES LAWN CARE</span>
+          </div>
+          <p class="eyebrow">LOCAL • RELIABLE • SINCE 2021</p>
           <h1>A better lawn<br><span>starts here.</span></h1>
           <p class="hero-text">
-            Reliable lawn mowing and maintenance for homeowners in Olathe,
+            Dependable lawn mowing and maintenance for homeowners in Olathe,
             Kansas and surrounding areas.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="tel:9133331180">Get a Free Quote</a>
-            <a class="button outline-green" href="#services">View Services</a>
+            <a class="button primary" href="tel:9133331180">Get a Free Quote <span>→</span></a>
+            <a class="button white" href="#services">Explore Services</a>
           </div>
-          <p class="price-note dark-note">Mowing starts at <strong>$35 per cut</strong>. Pricing varies by yard size.</p>
+          <div class="hero-pills">
+            <span>✓ Clean cuts</span>
+            <span>✓ Regular service</span>
+            <span>✓ Local student-owned</span>
+          </div>
         </div>
-        <div class="hero-side">
-          <div class="hero-line"></div>
-          <p>LOCAL • RELIABLE • SINCE 2021</p>
-          <span>OLATHE, KANSAS</span>
+
+        <div class="hero-photo-card">
+          <div class="photo-badge">
+            <img src="assets/stripes-mark.jpeg" alt="">
+            <div><strong>THE STRIPES</strong><small>STANDARD</small></div>
+          </div>
+          <img src="assets/mowing-hero.jpeg" alt="Freshly mowed residential lawn">
+          <div class="photo-caption">
+            <strong>Clean. Consistent. Cared for.</strong>
+            <span>Professional-looking results without the hassle.</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="trust">
-      <div class="container trust-grid">
-        <div class="trust-item">
-          <span class="trust-icon">✓</span>
-          <div><strong>Quality Work</strong><small>Careful, consistent lawn maintenance</small></div>
+    <section class="quick-trust">
+      <div class="container quick-grid">
+        <div class="quick-card">
+          <div class="icon-circle">✓</div>
+          <div><strong>Quality Work</strong><small>Careful, consistent maintenance</small></div>
         </div>
-        <div class="trust-item">
-          <span class="trust-icon">◷</span>
-          <div><strong>Regular Service</strong><small>Weekly and biweekly options</small></div>
+        <div class="quick-card">
+          <div class="icon-circle">↻</div>
+          <div><strong>Flexible Schedules</strong><small>Weekly & biweekly options</small></div>
         </div>
-        <div class="trust-item">
-          <span class="trust-icon">⌖</span>
-          <div><strong>Local Service</strong><small>Focused on Olathe and nearby areas</small></div>
+        <div class="quick-card">
+          <div class="icon-circle">⌖</div>
+          <div><strong>Local Service</strong><small>Olathe and nearby areas</small></div>
         </div>
-        <div class="trust-item">
-          <span class="trust-icon">★</span>
-          <div><strong>Since 2021</strong><small>Years of mowing experience</small></div>
+        <div class="quick-card">
+          <div class="icon-circle">★</div>
+          <div><strong>Since 2021</strong><small>Built on hands-on experience</small></div>
         </div>
       </div>
     </section>
 
-    <section class="section intro" id="about">
-      <div class="container two-column">
-        <div>
-          <p class="eyebrow green">WHY STRIPES</p>
-          <h2>Simple service.<br><span>Clean results.</span></h2>
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="pricing-head">
+          <div>
+            <p class="eyebrow green">SIMPLE PRICING</p>
+            <h2>Choose a schedule.<br><span>We'll handle the lawn.</span></h2>
+          </div>
+          <p class="pricing-intro">
+            Regular mowing makes it easy to keep your property looking maintained.
+            Pricing starts at <strong>$35 per cut</strong> and varies by yard size.
+          </p>
         </div>
-        <div class="intro-copy">
-          <p>
-            Stripes Lawn Care provides high-quality lawn maintenance for homeowners
-            who want dependable service without the hassle.
-          </p>
-          <p>
-            We keep our work focused on what we do best: mowing, regular lawn
-            maintenance, mulching, and smaller landscaping-related jobs.
-          </p>
+
+        <div class="pricing-cards">
+          <article class="price-card featured">
+            <div class="price-icon">↻</div>
+            <p>REGULAR SERVICE</p>
+            <h3>Weekly</h3>
+            <strong class="price">From $35<span>/cut</span></strong>
+            <span class="price-line"></span>
+            <ul>
+              <li>Consistent mowing schedule</li>
+              <li>Clean, maintained appearance</li>
+              <li>Great for active growing seasons</li>
+            </ul>
+            <a href="tel:9133331180">Get a weekly quote →</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-icon">↗</div>
+            <p>REGULAR SERVICE</p>
+            <h3>Biweekly</h3>
+            <strong class="price">From $35<span>/cut</span></strong>
+            <span class="price-line"></span>
+            <ul>
+              <li>Every-other-week service</li>
+              <li>Simple recurring maintenance</li>
+              <li>Good fit for lower-growth periods</li>
+            </ul>
+            <a href="tel:9133331180">Get a biweekly quote →</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-icon">✦</div>
+            <p>ONE-TIME HELP</p>
+            <h3>Custom Jobs</h3>
+            <strong class="price">Ask for a quote</strong>
+            <span class="price-line"></span>
+            <ul>
+              <li>One-time mowing</li>
+              <li>Mulching projects</li>
+              <li>Smaller landscaping jobs</li>
+            </ul>
+            <a href="tel:9133331180">Ask about your yard →</a>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="section services" id="services">
       <div class="container">
-        <div class="section-heading centered">
-          <p class="eyebrow green">WHAT WE DO</p>
-          <h2>Lawn care, done right.</h2>
-          <p>Professional maintenance to keep your property looking its best.</p>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow green">WHAT WE DO</p>
+            <h2>More than just<br><span>a quick mow.</span></h2>
+          </div>
+          <p>Focused lawn maintenance and smaller outdoor jobs to keep your property looking cared for.</p>
         </div>
 
-        <div class="service-list">
-          <article class="service">
+        <div class="service-grid">
+          <article class="service-card service-main">
+            <div class="service-number">01</div>
             <div class="service-icon">✦</div>
-            <div>
-              <h3>Lawn Mowing</h3>
-              <p>Clean, consistent cuts for residential lawns. Prices start at $35 per cut and vary with yard size.</p>
-            </div>
+            <h3>Lawn Mowing</h3>
+            <p>Clean, consistent cuts for residential lawns. Prices start at $35 per cut and vary with yard size.</p>
+            <a href="tel:9133331180">Get a quote →</a>
           </article>
-          <article class="service">
+          <article class="service-card">
+            <div class="service-number">02</div>
             <div class="service-icon">↻</div>
-            <div>
-              <h3>Weekly & Biweekly Service</h3>
-              <p>Choose a regular schedule that fits your property and keeps your lawn looking maintained.</p>
-            </div>
+            <h3>Weekly & Biweekly</h3>
+            <p>Pick a recurring schedule that fits your property and keeps your lawn looking maintained.</p>
+            <a href="#pricing">See schedules →</a>
           </article>
-          <article class="service">
+          <article class="service-card">
+            <div class="service-number">03</div>
             <div class="service-icon">✿</div>
-            <div>
-              <h3>Mulching</h3>
-              <p>Small mulching projects and maintenance work that help keep beds and outdoor areas looking tidy.</p>
-            </div>
+            <h3>Mulching</h3>
+            <p>Small mulching projects and maintenance work to keep beds and outdoor areas tidy.</p>
+            <a href="tel:9133331180">Ask about it →</a>
           </article>
-          <article class="service">
+          <article class="service-card">
+            <div class="service-number">04</div>
             <div class="service-icon">+</div>
-            <div>
-              <h3>Small Landscaping Jobs</h3>
-              <p>Smaller maintenance-related landscaping tasks are available by request.</p>
-            </div>
+            <h3>Small Landscaping</h3>
+            <p>Smaller maintenance-related landscaping tasks are available by request.</p>
+            <a href="tel:9133331180">Ask about it →</a>
           </article>
         </div>
 
         <div class="service-note">
-          <strong>Our focus:</strong> lawn maintenance and smaller landscaping work.
-          We do <strong>not</strong> provide hardscaping or heavy landscaping.
+          <span>STRIPES FOCUS</span>
+          <p>We specialize in lawn maintenance and smaller landscaping work. We do <strong>not</strong> provide hardscaping or heavy landscaping.</p>
         </div>
       </div>
     </section>
 
-    <section class="section story">
-      <div class="container story-grid">
-        <div class="story-copy">
-          <p class="eyebrow green">A LOCAL BUSINESS</p>
+    <section class="about-band" id="about">
+      <div class="container about-grid">
+        <div class="about-mark">
+          <img src="assets/stripes-mark.jpeg" alt="Stripes Lawn Care logo mark">
+          <span>STRIPES<br>LAWN CARE</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow light">A LOCAL BUSINESS</p>
           <h2>Built while<br><span>still in high school.</span></h2>
           <p>
             Stripes Lawn Care is operated by a high school student who started
@@ -151,14 +221,11 @@
             When you choose Stripes, you're supporting a local student while
             getting dependable lawn care from someone who takes the work seriously.
           </p>
-        </div>
-        <div class="story-card">
-          <div class="story-card-mark">S</div>
-          <h3>Local. Hardworking. Reliable.</h3>
-          <p>
-            The goal is simple: show up, do the job right, and leave the property
-            looking better than when we arrived.
-          </p>
+          <div class="about-stats">
+            <div><strong>2021</strong><span>Started mowing</span></div>
+            <div><strong>LOCAL</strong><span>Olathe-based</span></div>
+            <div><strong>100%</strong><span>Focused on your lawn</span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -176,6 +243,7 @@
           <a class="text-button" href="tel:9133331180">Ask about your address →</a>
         </div>
         <div class="area-card">
+          <div class="area-logo"><img src="assets/stripes-mark.jpeg" alt=""></div>
           <div class="pin">●</div>
           <div class="area-name">OLATHE, KS</div>
           <div class="area-ring ring-one"></div>
@@ -190,6 +258,10 @@
       <div class="container photo-wrap">
         <div class="photo">
           <img src="assets/lawn-photo.jpeg" alt="A freshly maintained residential lawn">
+          <div class="photo-overlay">
+            <img src="assets/stripes-mark.jpeg" alt="">
+            <span>STRIPES STANDARD</span>
+          </div>
         </div>
         <div class="photo-copy">
           <p class="eyebrow green">THE STRIPES STANDARD</p>
@@ -198,21 +270,29 @@
             Every property is different, but the goal stays the same:
             dependable service and a yard that looks cared for.
           </p>
-          <a class="button primary dark-text" href="#contact">Get Started</a>
+          <div class="check-row"><span>✓</span> Reliable recurring service</div>
+          <div class="check-row"><span>✓</span> Clean, professional results</div>
+          <div class="check-row"><span>✓</span> Friendly local service</div>
+          <a class="button primary" href="tel:9133331180">Get Started <span>→</span></a>
         </div>
       </div>
     </section>
 
     <section class="contact" id="contact">
+      <div class="contact-shape contact-shape-one"></div>
+      <div class="contact-shape contact-shape-two"></div>
       <div class="container contact-box">
+        <div class="contact-logo">
+          <img src="assets/stripes-mark.jpeg" alt="">
+        </div>
         <div>
           <p class="eyebrow light-green">READY TO GET STARTED?</p>
-          <h2>Let's take care of your lawn.</h2>
+          <h2>Let's take care<br><span>of your lawn.</span></h2>
           <p>Call or email Stripes Lawn Care for a quote based on your property.</p>
         </div>
         <div class="contact-actions">
-          <a href="tel:9133331180"><span>Call</span> 913-333-1180</a>
-          <a href="mailto:stripesmowing@gmail.com"><span>Email</span> stripesmowing@gmail.com</a>
+          <a href="tel:9133331180"><span>CALL</span> 913-333-1180</a>
+          <a href="mailto:stripesmowing@gmail.com"><span>EMAIL</span> stripesmowing@gmail.com</a>
         </div>
       </div>
     </section>
@@ -227,6 +307,7 @@
       <div>
         <strong>Explore</strong>
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
         <a href="#area">Service Area</a>
       </div>

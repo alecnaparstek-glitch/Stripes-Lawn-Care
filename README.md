@@ -1,8 +1,6 @@
-# Stripes Lawn Care
+# Stripes Lawn Care — Green Redesign
 
-Clean static HTML/CSS website for Stripes Lawn Care.
+Static HTML/CSS site redesigned with a stronger green visual identity, more logo placements,
+decorative shapes, a photo-forward hero, and pricing/schedule content before the services section.
 
-The hero is intentionally photo-free for a cleaner, more professional first impression.
-The newest Stripes logo is used in the header, hero graphic, and footer.
-
-Cloudflare: no build command is required.
+No build command is required for Cloudflare Pages or other static hosting.
