@@ -1,12 +1,13 @@
-# Stripes Lawn Care Website
+# Stripes Lawn Care
 
-Static HTML/CSS website for Stripes Lawn Care.
+Static website built with HTML/CSS.
 
-Files:
 - index.html
 - style.css
-- assets/stripes-logo.jpeg
-- assets/mowing.jpeg
-- assets/stripes-mark.jpeg
+- assets/
+  - stripes-logo.jpeg
+  - stripes-mark.jpeg
+  - mowing-hero.jpeg
+  - lawn-photo.jpeg
 
-To publish on Cloudflare Pages, connect this GitHub repository and leave the build command blank.
+Cloudflare: use no build command for this static site.
